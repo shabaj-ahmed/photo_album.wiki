@@ -16,10 +16,13 @@ The project prioritises simplicity, privacy, and offline use. It is not designed
 
 # Table of Contents
 
-## [1. Systems requirements](https://github.com/shabaj-ahmed/photo_album/wiki/System-Requirements)
+### [1. Systems requirements](https://github.com/shabaj-ahmed/photo_album/wiki/System-Requirements)
 
-## [2. Design Decisions](https://github.com/shabaj-ahmed/photo_album/wiki/Design-Decisions)
 
-## [3. Technology](https://github.com/shabaj-ahmed/photo_album/wiki/Technology)
+### [2. Design Decisions](https://github.com/shabaj-ahmed/photo_album/wiki/Design-Decisions)
 
-## [4. Future Work and Known Limitations](https://github.com/shabaj-ahmed/photo_album/wiki/Future-Work-and-Known-Limitations)
+
+### [3. Technology](https://github.com/shabaj-ahmed/photo_album/wiki/Technology)
+
+
+### [4. Future Work and Known Limitations](https://github.com/shabaj-ahmed/photo_album/wiki/Future-Work-and-Known-Limitations)
