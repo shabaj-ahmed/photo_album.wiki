@@ -29,6 +29,7 @@ To support many-to-many relationships—where each image can be tagged with mult
 ### Table Descriptions
 #### `ImageMetadata`
 Stores one row per image with general metadata.
+<center>
 | Column        | Type    | Description                             |
 | ------------- | ------- | --------------------------------------- |
 | `id`          | INTEGER | Primary key                             |
@@ -37,6 +38,7 @@ Stores one row per image with general metadata.
 | `location`    | TEXT    | Location associated with the image      |
 | `date`        | TEXT    | Date of the image (as string)           |
 | `tagged`      | INTEGER | Boolean flag (1 = tagged, 0 = untagged) |
+</center>
 
 ---
 
