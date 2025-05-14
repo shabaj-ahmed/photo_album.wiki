@@ -26,3 +26,4 @@ The project prioritises simplicity, privacy, and offline use. It is not designed
 
 
 ### [4. Future Work and Known Limitations](https://github.com/shabaj-ahmed/photo_album/wiki/Future-Work-and-Known-Limitations)
+
