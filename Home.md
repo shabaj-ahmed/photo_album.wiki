@@ -15,6 +15,7 @@ The project prioritises simplicity, privacy, and offline use. It is not designed
 - Offline use with no external dependencies.
 
 # Table of Contents
+
 ## [1. Systems requirements](https://github.com/shabaj-ahmed/photo_album/wiki/System-Requirements)
 
 ## [2. Design Decisions](https://github.com/shabaj-ahmed/photo_album/wiki/Design-Decisions)
