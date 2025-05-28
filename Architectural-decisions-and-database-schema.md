@@ -2,10 +2,29 @@
 - **PyQt6** – for building the GUI.
 - **SQLite** – used as the local database for storing metadata.
 
+## Software Architecture
+This project adopts the Model-View-Controller (MVC) architecture to promote modularity, separation of concerns, and long-term maintainability. The decision to use MVC was driven by the need to clearly separate the user interface logic, business logic, and data access, making the codebase easier to understand and extend.
+The MVC pattern divides the application into three interconnected components:
+* Model: Handles all interactions with the SQLite database, including reading and writing image metadata and performing filtered queries.
+* View: Responsible for rendering the user interface and presenting data to the user. It reacts to updates from the controller but contains no business logic or direct data access code.
+* Controller: Serves as the intermediary between the view and the model. It processes user input, applies business logic, and updates either the model or the view as needed.
+
+### File Structure
+The codebase is structured around these components to support the MVC architecture:
+* Model
+> * database_manager.py: Manages all database operations, including CRUD actions and filtered image queries.
+* View
+> * main_window.py: Implements the overall UI layout and main interface logic using PyQt6.
+> * widgets/: Contains reusable UI components, such as editable dropdowns and custom toast notifications.
+* Controller
+> * main_controller.py: Orchestrates the application logic, including loading image folders, updating metadata, applying filters, and handling user interactions.
+
+Each part of the application has a well-defined role, making the system easier to scale and maintain as new features are introduced.
+
 ## Architecture Notes
 The photo album application was developed using a simple, modular design that reflects its limited scope and focused purpose: to make photo tagging and filtering straightforward and user-friendly. The system was not intended to be scaled or deployed in complex environments, so the emphasis was placed on clarity, maintainability, and ease of use.
 
-- **Object-Oriented Programming (OOP)**: Key components—such as image handling, metadata management, and user interface logic—were implemented as classes to improve separation of concerns and facilitate future updates.
+- **Object-Oriented Programming (OOP)**: Key components—such as image handling, metadata management, and user interface logic—were implemented as classes to improve the separation of concerns and facilitate future updates.
 - **Single Responsibility Principle**: Functions and classes were generally written to perform a single, clearly defined task, which helps keep the code understandable and easier to debug.
 - **Minimal External Dependencies**: Core functionality is implemented using standard Python libraries and PyQt6, making the application lightweight, portable, and easy to set up locally.
 - **Readability Over Optimisation**: Code was written with an emphasis on readability rather than performance or scalability, in line with the project’s aim to be easy to maintain and adapt by others.
