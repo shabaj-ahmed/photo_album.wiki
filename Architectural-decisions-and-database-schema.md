@@ -53,14 +53,14 @@ Stores one row per image with general metadata.
 | `id`          | INTEGER | Primary key                             |
 | `filename`    | TEXT    | Unique filename of the image            |
 | `description` | TEXT    | User-provided description of the image  |
-| `location`    | TEXT    | Location associated with the image      |
 | `date`        | TEXT    | Date of the image (as string)           |
 | `tagged`      | INTEGER | Boolean flag (1 = tagged, 0 = untagged) |
+| `location_id`    | INTEGER    | Foreign key to `Location.id      |
 
 ---
 
 #### `Person`
-Stores unique names of individuals who appear in images.
+Stores the unique names of individuals who appear in images.
 | Column        | Type    | Description               |
 | ------------- | ------- | ------------------------- |
 | `id`          | INTEGER | Primary key               |
@@ -113,3 +113,17 @@ Join table linking images to emotions (many-to-many).
 | `image_id`   | INTEGER | Foreign key to `ImageMetadata.id`                |
 | `emotion_id` | INTEGER | Foreign key to `EmotionTag.id`                   |
 |              |         | Composite primary key (`image_id`, `emotion_id`) |
+
+#### `Location`
+Stores structured location data that can be associated with images.
+| Column     | Type    | Description                                   |
+|------------|---------|-----------------------------------------------|
+| `id`       | INTEGER | Primary key                                   |
+| `name`     | TEXT    | Name of the location                          |
+| `category` | TEXT    | Optional category                             |
+| `country`  | TEXT    | Country where the picture was taken.          |
+| `region`   | TEXT    | Regional subdivision                          |
+| `city`     | TEXT    | City name                                     |
+| `postcode` | TEXT    | Postal code of the location                   |
+
+This table is referenced by the `ImageMetadata` table via the `location_id` foreign key, allowing each image to be optionally linked to a structured location entry. Therefore, supporting location based filtering (e.g., all photos taken in "London" or in "Museums").
